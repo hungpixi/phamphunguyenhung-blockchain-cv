@@ -270,11 +270,25 @@
             margin-bottom: 3px;
         }
 
+        .project .item-title a {
+            color: var(--deep);
+            text-decoration: none;
+        }
+
         .stack {
             color: var(--accent-dark);
             font-weight: 800;
             font-size: 9.2px;
             margin-bottom: 5px;
+        }
+
+        .repo-link {
+            display: inline-block;
+            margin-top: 6px;
+            color: #0369a1;
+            font-size: 9.2px;
+            font-weight: 800;
+            text-decoration: none;
         }
 
         .footer {
@@ -501,43 +515,55 @@
                 <div class="section-title">Selected Projects</div>
                 <div class="project-grid">
                     <article class="project">
-                        <div class="item-title">Solana Arbitrage Bot</div>
+                        <div class="item-title">
+                            <a href="https://github.com/hungpixi/comarai-arb-bot">Solana Arbitrage Bot</a>
+                        </div>
                         <div class="stack">TypeScript &middot; Solana &middot; DeFi &middot; On-chain Execution</div>
                         <ul>
                             <li>Built stablecoin arbitrage logic for Solana DeFi markets.</li>
                             <li>Implemented real-time execution flow around price checks, transaction timing, and risk gates.</li>
                             <li>Designed controls for failed transactions, slippage, liquidity limits, and execution safety.</li>
                         </ul>
+                        <a class="repo-link" href="https://github.com/hungpixi/comarai-arb-bot">github.com/hungpixi/comarai-arb-bot</a>
                     </article>
 
                     <article class="project">
-                        <div class="item-title">AI Trading Signal Engine</div>
+                        <div class="item-title">
+                            <a href="https://github.com/hungpixi/xauusd-smc-signal-engine">AI Trading Signal Engine</a>
+                        </div>
                         <div class="stack">Python &middot; XGBoost &middot; Smart Money Concepts</div>
                         <ul>
                             <li>Built ML-based signal system from structured market features and Smart Money Concepts.</li>
                             <li>Applied walk-forward validation to reduce overfitting and test regime robustness.</li>
                             <li>Focused on evidence-based decisions instead of discretionary chart reading.</li>
                         </ul>
+                        <a class="repo-link" href="https://github.com/hungpixi/xauusd-smc-signal-engine">github.com/hungpixi/xauusd-smc-signal-engine</a>
                     </article>
 
                     <article class="project">
-                        <div class="item-title">Reinforcement Learning Trading Bot</div>
+                        <div class="item-title">
+                            <a href="https://github.com/hungpixi/btc-smc-rl-bot">Reinforcement Learning Trading Bot</a>
+                        </div>
                         <div class="stack">Python &middot; PPO &middot; Stable-Baselines3 &middot; MT5</div>
                         <ul>
                             <li>Developed PPO agent using multi-timeframe market features.</li>
                             <li>Designed adaptive trading loop for training, evaluation, and execution research.</li>
                             <li>Connected ML experimentation with practical broker-side execution constraints.</li>
                         </ul>
+                        <a class="repo-link" href="https://github.com/hungpixi/btc-smc-rl-bot">github.com/hungpixi/btc-smc-rl-bot</a>
                     </article>
 
                     <article class="project">
-                        <div class="item-title">Crypto Automation Workflows</div>
+                        <div class="item-title">
+                            <a href="https://github.com/hungpixi/telegram-crypto-bot">Crypto Automation Workflows</a>
+                        </div>
                         <div class="stack">Python &middot; Browser Automation &middot; Telegram &middot; Web3 Ops</div>
                         <ul>
                             <li>Built scalable automation for airdrop workflows, account operations, and repetitive crypto tasks.</li>
                             <li>Created Telegram bots for data aggregation, filtering, and operational notifications.</li>
                             <li>Reduced manual monitoring with always-on scripts and structured alerts.</li>
                         </ul>
+                        <a class="repo-link" href="https://github.com/hungpixi/telegram-crypto-bot">github.com/hungpixi/telegram-crypto-bot</a>
                     </article>
                 </div>
             </section>
