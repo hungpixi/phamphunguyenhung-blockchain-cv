@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blockchain CV - Pham Phu Nguyen Hung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #111827;
+            --muted: #4b5563;
+            --soft: #6b7280;
+            --line: #d1d5db;
+            --panel: #f7f8fb;
+            --accent: #14b8a6;
+            --accent-dark: #0f766e;
+            --deep: #0b1120;
+            --paper: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            background: #e5e7eb;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Inter", Arial, sans-serif;
+            color: var(--ink);
+            background: #e5e7eb;
+            font-size: 10.6px;
+            line-height: 1.48;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .sheet {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto 18px;
+            background: var(--paper);
+            box-shadow: 0 18px 45px rgba(15, 23, 42, 0.16);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #08111f 0%, #111827 52%, #0f766e 140%);
+            color: #fff;
+            padding: 26px 32px 22px;
+        }
+
+        .eyebrow {
+            color: #7dd3fc;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 29px;
+            line-height: 1;
+            font-weight: 800;
+            letter-spacing: 0;
+        }
+
+        .role {
+            margin-top: 8px;
+            font-size: 13.2px;
+            color: #d1fae5;
+            font-weight: 650;
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: repeat(4, auto);
+            gap: 10px 14px;
+            align-items: center;
+            margin-top: 15px;
+            color: #d1d5db;
+            font-size: 9.7px;
+        }
+
+        .contact span,
+        .contact a {
+            white-space: nowrap;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 1fr 235px;
+            gap: 0;
+        }
+
+        .main {
+            padding: 20px 24px 22px 32px;
+        }
+
+        .side {
+            min-height: calc(297mm - 119px);
+            background: var(--panel);
+            border-left: 1px solid var(--line);
+            padding: 20px 26px 22px 20px;
+        }
+
+        .section {
+            margin-bottom: 15px;
+            break-inside: avoid;
+        }
+
+        .section-title {
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.3px;
+            text-transform: uppercase;
+            color: var(--deep);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 4px;
+            margin-bottom: 9px;
+        }
+
+        .summary {
+            font-size: 11px;
+            color: #243244;
+            margin: 0;
+        }
+
+        .highlight {
+            border: 1px solid rgba(20, 184, 166, 0.28);
+            background: #ecfeff;
+            border-radius: 7px;
+            padding: 10px 11px;
+            margin-top: 10px;
+        }
+
+        .highlight-title {
+            font-weight: 800;
+            color: #0f766e;
+            font-size: 11px;
+            margin-bottom: 3px;
+        }
+
+        .item {
+            margin-bottom: 11px;
+            break-inside: avoid;
+        }
+
+        .item-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .item-title {
+            font-weight: 800;
+            color: var(--deep);
+            font-size: 11.6px;
+        }
+
+        .item-meta {
+            color: var(--soft);
+            font-size: 9.4px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .subline {
+            color: var(--accent-dark);
+            font-size: 10.2px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 15px;
+        }
+
+        li {
+            margin-bottom: 2.5px;
+            color: var(--muted);
+        }
+
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .tag {
+            border-radius: 5px;
+            background: #e5e7eb;
+            color: #263244;
+            padding: 3px 7px;
+            font-size: 9.2px;
+            font-weight: 700;
+        }
+
+        .metric {
+            border-left: 3px solid var(--accent);
+            padding-left: 8px;
+            margin-bottom: 9px;
+            color: var(--muted);
+        }
+
+        .metric strong {
+            display: block;
+            color: var(--deep);
+            font-size: 10.2px;
+            margin-bottom: 1px;
+        }
+
+        .page-header {
+            height: 54px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 32px;
+            color: #fff;
+            background: var(--deep);
+        }
+
+        .page-header strong {
+            font-size: 13px;
+            letter-spacing: 0;
+        }
+
+        .page-header span {
+            font-size: 9.5px;
+            color: #9ca3af;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.1px;
+        }
+
+        .wide {
+            padding: 20px 32px 24px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px 16px;
+        }
+
+        .project {
+            border: 1px solid var(--line);
+            border-radius: 7px;
+            padding: 11px 12px;
+            break-inside: avoid;
+        }
+
+        .project .item-title {
+            margin-bottom: 3px;
+        }
+
+        .stack {
+            color: var(--accent-dark);
+            font-weight: 800;
+            font-size: 9.2px;
+            margin-bottom: 5px;
+        }
+
+        .footer {
+            position: absolute;
+            left: 32px;
+            right: 32px;
+            bottom: 18px;
+            border-top: 1px solid var(--line);
+            padding-top: 8px;
+            color: var(--soft);
+            font-size: 9.3px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        @media print {
+            html,
+            body {
+                background: #fff;
+            }
+
+            .sheet {
+                height: 297mm;
+                min-height: 297mm;
+                margin: 0;
+                box-shadow: none;
+                page-break-after: always;
+            }
+
+            .sheet:last-child {
+                page-break-after: auto;
+            }
+        }
+
+        @media screen and (max-width: 900px) {
+            .sheet {
+                width: 100%;
+                min-height: auto;
+                margin: 0;
+            }
+
+            .layout,
+            .project-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .side {
+                min-height: auto;
+                border-left: 0;
+                border-top: 1px solid var(--line);
+            }
+
+            .contact {
+                grid-template-columns: 1fr;
+            }
+
+            .footer {
+                position: static;
+                margin: 14px 32px 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="sheet">
+        <header class="hero">
+            <div class="eyebrow">Blockchain CV</div>
+            <h1>PHAM PHU NGUYEN HUNG</h1>
+            <div class="role">Fullstack Developer &middot; AI & Blockchain Builder</div>
+            <div class="contact">
+                <span>Ho Chi Minh City, Vietnam</span>
+                <a href="mailto:hungphamphunguyen@gmail.com">hungphamphunguyen@gmail.com</a>
+                <a href="https://github.com/hungpixi">github.com/hungpixi</a>
+                <a href="https://blockchain.phamphunguyenhung.com">blockchain.phamphunguyenhung.com</a>
+            </div>
+        </header>
+
+        <div class="layout">
+            <main class="main">
+                <section class="section">
+                    <div class="section-title">Profile Summary</div>
+                    <p class="summary">
+                        Fullstack developer with 2+ years building AI-driven systems, automated trading pipelines, and
+                        blockchain applications. Strong in end-to-end product work from research and wireframes to
+                        development, deployment, monitoring, and iteration. My current focus is applying AI and crypto
+                        infrastructure to build useful systems: on-chain bots, DeFi execution tools, automation
+                        pipelines, and data-driven trading products.
+                    </p>
+                    <div class="highlight">
+                        <div class="highlight-title">Solana Hackathon 2022 - Crypto Entry Point</div>
+                        Participated in Solana Hackathon 2022, where I moved from curiosity into hands-on crypto
+                        building. I worked on Solana product concepts, wallet-connected wireframes, user flows, and
+                        technical specs around on-chain interactions. That experience opened the path into Solana
+                        contracts/programs, DeFi mechanics, client integration, on-chain automation, and crypto product
+                        engineering through the present.
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="section-title">Experience</div>
+                    <div class="item">
+                        <div class="item-head">
+                            <div class="item-title">Founder & AI Systems Developer</div>
+                            <div class="item-meta">2024 - Present</div>
+                        </div>
+                        <div class="subline">Comarai</div>
+                        <ul>
+                            <li>Built and deployed AI trading systems across Forex and crypto markets.</li>
+                            <li>Designed research-to-execution pipelines for backtesting, signal generation, and live operations.</li>
+                            <li>Developed Python backtesting frameworks with walk-forward validation and robustness checks.</li>
+                            <li>Managed 40+ GitHub repositories covering AI agents, trading systems, automation, and Web3 tooling.</li>
+                        </ul>
+                    </div>
+
+                    <div class="item">
+                        <div class="item-head">
+                            <div class="item-title">Automation & Web3 Operations</div>
+                            <div class="item-meta">2023 - 2024</div>
+                        </div>
+                        <div class="subline">Freelance / Independent Builder</div>
+                        <ul>
+                            <li>Built large-scale automation workflows for crypto campaigns, airdrop operations, and data collection.</li>
+                            <li>Developed Telegram bots and parsers for market data aggregation and operational alerts.</li>
+                            <li>Used browser automation and anti-detect profiles to scale repetitive workflows safely and reliably.</li>
+                            <li>Connected frontend interfaces, scripts, and backend services into maintainable operational systems.</li>
+                        </ul>
+                    </div>
+
+                    <div class="item">
+                        <div class="item-head">
+                            <div class="item-title">Solana Hackathon Participant</div>
+                            <div class="item-meta">2022</div>
+                        </div>
+                        <div class="subline">Solana Ecosystem</div>
+                        <ul>
+                            <li>Explored Solana application architecture, wallet flows, and contract/client interaction patterns.</li>
+                            <li>Produced wireframes, user journeys, and product specifications for crypto-native features.</li>
+                            <li>Built foundation for deeper work in Solana, DeFi, bots, on-chain data, and Web3 automation.</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="side">
+                <section class="section">
+                    <div class="section-title">Core Skills</div>
+                    <div class="metric">
+                        <strong>Programming</strong>
+                        Python, TypeScript, JavaScript, MQL5, Node.js
+                    </div>
+                    <div class="metric">
+                        <strong>Blockchain</strong>
+                        Solana, DeFi, on-chain bots, wallet flows, smart contract integration
+                    </div>
+                    <div class="metric">
+                        <strong>AI / ML</strong>
+                        XGBoost, PPO, feature engineering, backtesting, signal engines
+                    </div>
+                    <div class="metric">
+                        <strong>Automation</strong>
+                        LLM APIs, prompt engineering, browser automation, Telegram bots
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="section-title">Crypto Focus</div>
+                    <div class="tag-grid">
+                        <span class="tag">Solana</span>
+                        <span class="tag">DeFi</span>
+                        <span class="tag">Arbitrage</span>
+                        <span class="tag">On-chain Data</span>
+                        <span class="tag">Wallet UX</span>
+                        <span class="tag">Contract Flows</span>
+                        <span class="tag">Trading Bots</span>
+                        <span class="tag">Airdrop Ops</span>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="section-title">Education</div>
+                    <div class="metric">
+                        <strong>UIT - VNUHCM</strong>
+                        B.Sc. Information Technology, expected 2028
+                    </div>
+                    <div class="metric">
+                        <strong>BTEC Pearson</strong>
+                        Business, Marketing
+                    </div>
+                </section>
+
+                <section class="section">
+                    <div class="section-title">Languages</div>
+                    <div class="metric">
+                        <strong>Vietnamese</strong>
+                        Native
+                    </div>
+                    <div class="metric">
+                        <strong>English</strong>
+                        Upper-Intermediate
+                    </div>
+                    <div class="metric">
+                        <strong>French</strong>
+                        B2
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </section>
+
+    <section class="sheet">
+        <header class="page-header">
+            <strong>Selected Blockchain, AI & Trading Systems</strong>
+            <span>Page 2 / Portfolio Detail</span>
+        </header>
+
+        <main class="wide">
+            <section class="section">
+                <div class="section-title">Selected Projects</div>
+                <div class="project-grid">
+                    <article class="project">
+                        <div class="item-title">Solana Arbitrage Bot</div>
+                        <div class="stack">TypeScript &middot; Solana &middot; DeFi &middot; On-chain Execution</div>
+                        <ul>
+                            <li>Built stablecoin arbitrage logic for Solana DeFi markets.</li>
+                            <li>Implemented real-time execution flow around price checks, transaction timing, and risk gates.</li>
+                            <li>Designed controls for failed transactions, slippage, liquidity limits, and execution safety.</li>
+                        </ul>
+                    </article>
+
+                    <article class="project">
+                        <div class="item-title">AI Trading Signal Engine</div>
+                        <div class="stack">Python &middot; XGBoost &middot; Smart Money Concepts</div>
+                        <ul>
+                            <li>Built ML-based signal system from structured market features and Smart Money Concepts.</li>
+                            <li>Applied walk-forward validation to reduce overfitting and test regime robustness.</li>
+                            <li>Focused on evidence-based decisions instead of discretionary chart reading.</li>
+                        </ul>
+                    </article>
+
+                    <article class="project">
+                        <div class="item-title">Reinforcement Learning Trading Bot</div>
+                        <div class="stack">Python &middot; PPO &middot; Stable-Baselines3 &middot; MT5</div>
+                        <ul>
+                            <li>Developed PPO agent using multi-timeframe market features.</li>
+                            <li>Designed adaptive trading loop for training, evaluation, and execution research.</li>
+                            <li>Connected ML experimentation with practical broker-side execution constraints.</li>
+                        </ul>
+                    </article>
+
+                    <article class="project">
+                        <div class="item-title">Crypto Automation Workflows</div>
+                        <div class="stack">Python &middot; Browser Automation &middot; Telegram &middot; Web3 Ops</div>
+                        <ul>
+                            <li>Built scalable automation for airdrop workflows, account operations, and repetitive crypto tasks.</li>
+                            <li>Created Telegram bots for data aggregation, filtering, and operational notifications.</li>
+                            <li>Reduced manual monitoring with always-on scripts and structured alerts.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-title">How I Build</div>
+                <div class="project-grid">
+                    <article class="project">
+                        <div class="item-title">Product First</div>
+                        <ul>
+                            <li>Start from user flow, wireframe, and execution path before writing code.</li>
+                            <li>Translate rough crypto ideas into usable screens, system boundaries, and technical tasks.</li>
+                        </ul>
+                    </article>
+                    <article class="project">
+                        <div class="item-title">System Ownership</div>
+                        <ul>
+                            <li>Own full path from research to deployment: frontend, backend, data, scripts, and operations.</li>
+                            <li>Prefer practical systems that run reliably with minimal manual maintenance.</li>
+                        </ul>
+                    </article>
+                    <article class="project">
+                        <div class="item-title">Crypto Native Learning Loop</div>
+                        <ul>
+                            <li>Use hackathons, bots, on-chain experiments, and DeFi execution projects as learning surface.</li>
+                            <li>Keep improving across contracts/programs, wallet UX, transaction flows, and automation.</li>
+                        </ul>
+                    </article>
+                    <article class="project">
+                        <div class="item-title">AI + Blockchain Direction</div>
+                        <ul>
+                            <li>Interested in AI agents that reason over market data, on-chain state, and automated execution.</li>
+                            <li>Focused on products where AI improves decision speed and blockchain supplies open financial rails.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-title">Technical Stack</div>
+                <div class="tag-grid">
+                    <span class="tag">Python</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">Solana Web3.js</span>
+                    <span class="tag">DeFi Bots</span>
+                    <span class="tag">Wallet Integrations</span>
+                    <span class="tag">MQL5</span>
+                    <span class="tag">MT5</span>
+                    <span class="tag">XGBoost</span>
+                    <span class="tag">PPO</span>
+                    <span class="tag">Pandas</span>
+                    <span class="tag">Telegram APIs</span>
+                    <span class="tag">LLM APIs</span>
+                    <span class="tag">Prompt Engineering</span>
+                    <span class="tag">GitHub</span>
+                    <span class="tag">TradingView</span>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <span>Pham Phu Nguyen Hung - Blockchain CV</span>
+            <span>hungphamphunguyen@gmail.com - github.com/hungpixi</span>
+        </footer>
+    </section>
+</body>
+
+</html>
